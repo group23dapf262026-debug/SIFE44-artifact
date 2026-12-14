@@ -1,6 +1,6 @@
 # SIFE44: Capturing Interaction Distributions for Ethereum Fraud Detection
 
-Public reproducibility artifact for the SIFE44 manuscript. Authors are Duy Loi Duong, Thanh Dat Tran, Duy Luu Hoang, Minh Huy Tran, and Nhat Tung Le (FPT University, Ho Chi Minh City, Vietnam).
+Public reproducibility artifact for the SIFE44 manuscript. Authors are Duy Loi Duong, Thanh Dat Tran, Duy Luu Hoang, Minh Huy Tran, and Nhat-Tung Le (FPT University, Ho Chi Minh City, Vietnam).
 
 SIFE44 computes 44 label-free descriptors of typed Ethereum account interactions. The Pure36 subset excludes eight intensity descriptors. The study evaluates **Meta-IFD, R-GCN, GAT, GraphSAGE, LightGBM, XGBoost, and Random Forest** on the Phish and Ponzi benchmarks.
 

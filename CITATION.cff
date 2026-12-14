@@ -18,6 +18,6 @@ authors:
     given-names: Minh Huy
     affiliation: "FPT University, Ho Chi Minh City, Vietnam"
   - family-names: Le
-    given-names: Nhat Tung
+    given-names: Nhat-Tung
     affiliation: "FPT University, Ho Chi Minh City, Vietnam"
 abstract: "Readable code and frozen evidence for SIFE44/Pure36 comparisons on Phish and Ponzi, including seven classifiers, repeated-partition experiments, group removal, Direct, Shuffle, and exploratory activity matching."
