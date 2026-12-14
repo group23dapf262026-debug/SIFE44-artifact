@@ -210,6 +210,18 @@ def main():
     assert rank_fits.groupby(keys).model_seed.nunique().eq(5).all()
     all_rank_sm = rank_fits.groupby(keys)[rank_cols].mean().reset_index()
     all_ponzi_sm = all_rank_sm[all_rank_sm.dataset == "Ponzi"]
+    ponzi_fits = rank_fits[rank_fits.dataset == "Ponzi"].merge(
+        read_evidence("matching_balance_coverage.csv")[["dataset", "split_seed", "test_positive"]],
+        on=["dataset", "split_seed"], validate="many_to_one",
+    )
+    # Low-FPR recall is an integer true-positive count over the positive
+    # TEST support. Use exact counts to resolve ties across platforms.
+    true_positive_estimate = ponzi_fits["recall_at_test_fpr_le_1pct"] * ponzi_fits["test_positive"]
+    true_positive_count = np.rint(true_positive_estimate).astype(np.int64)
+    np.testing.assert_allclose(true_positive_estimate, true_positive_count, rtol=0, atol=1e-10)
+    ponzi_hits = ponzi_fits.assign(true_positives=true_positive_count).groupby(
+        ["model", "split_seed", "arm"]
+    ).true_positives.sum()
 
     all_rank_rows = []
     for (ds, model, arm), g in all_rank_sm.groupby(['dataset', 'model', 'arm']):
@@ -234,6 +246,14 @@ def main():
             for cand in ('X14_Pure36', 'X14_SIFE44'):
                 d_pp = (piv[cand] - piv['X14']).to_numpy(np.float64) * 100.0
                 res = corrected_resampling(d_pp, 'Ponzi')
+                if metric == 'recall_at_test_fpr_le_1pct':
+                    hit_pivot = ponzi_hits.loc[model].unstack('arm')
+                    hit_delta = hit_pivot[cand] - hit_pivot['X14']
+                    res.update(
+                        wins=int((hit_delta > 0).sum()),
+                        ties=int((hit_delta == 0).sum()),
+                        losses=int((hit_delta < 0).sum()),
+                    )
                 ponzi_rank_paired.append(dict(
                     dataset='Ponzi', model=model, family=MODEL_FAMILY[model], cohort_group=MODEL_GROUP[model],
                     metric=metric, candidate=cand, control='X14', **res,

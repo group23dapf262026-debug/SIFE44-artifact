@@ -3,7 +3,7 @@ message: "Please cite the associated SIFE44 manuscript and this artifact using t
 type: software
 repository-code: "https://github.com/group23dapf262026-debug/SIFE44-artifact"
 title: "SIFE44: Capturing Interaction Distributions for Ethereum Fraud Detection - Research Artifact"
-version: "1.0.0"
+version: "1.0.1"
 authors:
   - family-names: Duong
     given-names: Duy Loi

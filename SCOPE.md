@@ -8,7 +8,7 @@ This repository is a standalone public snapshot of the seven-model aggregate evi
 - The analysis scripts aggregate saved outputs, calculate paired test statistics and Holm adjustments, and redraw the statistical panels. The source of the Phish and Ponzi benchmarks and the upstream reference implementation is [Meta-IFD](https://github.com/GISec-Team/Meta-IFD).
 - The inputs in evidence/ consist of aggregate metrics indexed by dataset, classifier, input configuration, partition seed, or training seed. In addition, matching diagnostics record aggregate balance and coverage. There are no account addresses, participant-level rows, or stored model scores.
 - In results/, the ranking tables include all four original Ponzi Pure36-only rows. These rows extend the appendix-style CSVs and leave the manuscript's X14 and X14 + SIFE44 values intact.
-- The figure exports in figures/camera_ready/ are the exact manuscript assets. The copies produced by the redraw script may differ in PDF formatting across platforms. The statistical plot ledger captures the plotted values independently of the renderer.
+- Ponzi low-FPR recall win, tie, and loss counts compare integer true-positive totals within each partition. The figure exports in figures/camera_ready/ are the exact manuscript assets. The copies produced by the redraw script may differ in PDF formatting across platforms. The statistical plot ledger captures the plotted values independently of the renderer.
 
 ## Meaning of reproduction
 
