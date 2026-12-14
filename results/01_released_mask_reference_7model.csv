@@ -1,0 +1,135 @@
+dataset,model,family,cohort_group,arm,metric,mean_percent,sd_pp
+Phish,rf,Tabular,original_5,X14,accuracy,96.56419529837252,0.22147285196954
+Phish,rf,Tabular,original_5,X14,average_precision,98.77727337053196,0.08208596730294
+Phish,rf,Tabular,original_5,X14,binary_f1,96.1308257091917,0.24027820940439
+Phish,rf,Tabular,original_5,X14,fpr,4.48717948717948,0.39254643313832005
+Phish,rf,Tabular,original_5,X14,macro_f1,96.52053413538701,0.22262180457359002
+Phish,rf,Tabular,original_5,X14,micro_f1,96.56419529837252,0.22147285196954
+Phish,rf,Tabular,original_5,X14,precision,94.40181981750416,0.46433883738778003
+Phish,rf,Tabular,original_5,X14,recall,97.92531120331948,1.2412670766236365e-14
+Phish,rf,Tabular,original_5,X14,roc_auc,99.18541866155974,0.02427347623209
+Phish,lightgbm,Tabular,original_5,X14,accuracy,96.20253164556962,0.0
+Phish,lightgbm,Tabular,original_5,X14,average_precision,97.87630180410235,0.0
+Phish,lightgbm,Tabular,original_5,X14,binary_f1,95.74036511156189,1.2412670766236363e-14
+Phish,lightgbm,Tabular,original_5,X14,fpr,5.128205128205128,0.0
+Phish,lightgbm,Tabular,original_5,X14,macro_f1,96.15729511695548,0.0
+Phish,lightgbm,Tabular,original_5,X14,micro_f1,96.20253164556962,0.0
+Phish,lightgbm,Tabular,original_5,X14,precision,93.65079365079364,0.0
+Phish,lightgbm,Tabular,original_5,X14,recall,97.92531120331948,1.2412670766236363e-14
+Phish,lightgbm,Tabular,original_5,X14,roc_auc,98.8895095222896,1.2412670766236363e-14
+Phish,xgboost,Tabular,postreview_2,X14,accuracy,96.88969258589512,0.0808704512658079
+Phish,xgboost,Tabular,postreview_2,X14,average_precision,98.8214480502442,0.04735098536183267
+Phish,xgboost,Tabular,postreview_2,X14,binary_f1,96.49843524911827,0.08774992311483722
+Phish,xgboost,Tabular,postreview_2,X14,fpr,4.230769230769231,0.14333769086537143
+Phish,xgboost,Tabular,postreview_2,X14,macro_f1,96.85036695852804,0.08129968446677117
+Phish,xgboost,Tabular,postreview_2,X14,micro_f1,96.88969258589512,0.0808704512658079
+Phish,xgboost,Tabular,postreview_2,X14,pr_auc,98.82563167700826,0.0535058097663946
+Phish,xgboost,Tabular,postreview_2,X14,precision,94.72446215139442,0.1689077643561591
+Phish,xgboost,Tabular,postreview_2,X14,recall,98.3402489626556,0.0
+Phish,xgboost,Tabular,postreview_2,X14,recall_at_fpr_le_1pct,92.28215767634855,0.7537718723894143
+Phish,xgboost,Tabular,postreview_2,X14,roc_auc,99.18089690392594,0.020209884873935602
+Phish,sage,Homogeneous GNN,original_5,X14,accuracy,95.98553345388788,0.56319752269068
+Phish,sage,Homogeneous GNN,original_5,X14,average_precision,99.08435280565716,0.21331500309579002
+Phish,sage,Homogeneous GNN,original_5,X14,binary_f1,95.43225888957252,0.5834278326680901
+Phish,sage,Homogeneous GNN,original_5,X14,fpr,4.1025641025640995,1.4930531665195
+Phish,sage,Homogeneous GNN,original_5,X14,macro_f1,95.9254287666404,0.56049173821018
+Phish,sage,Homogeneous GNN,original_5,X14,micro_f1,95.98553345388788,0.56319752269068
+Phish,sage,Homogeneous GNN,original_5,X14,precision,94.79903463676051,1.7762102730714597
+Phish,sage,Homogeneous GNN,original_5,X14,recall,96.09958506224065,0.69432367347226
+Phish,sage,Homogeneous GNN,original_5,X14,roc_auc,99.19698904138737,0.11844730705648
+Phish,gat,Homogeneous GNN,original_5,X14,accuracy,96.23869801084992,0.59151635565266
+Phish,gat,Homogeneous GNN,original_5,X14,average_precision,98.6613782412537,0.45512622376563006
+Phish,gat,Homogeneous GNN,original_5,X14,binary_f1,95.7014663750614,0.6247792872065
+Phish,gat,Homogeneous GNN,original_5,X14,fpr,3.52564102564102,1.86889483809144
+Phish,gat,Homogeneous GNN,original_5,X14,macro_f1,96.1783744141952,0.59032002424691
+Phish,gat,Homogeneous GNN,original_5,X14,micro_f1,96.23869801084992,0.59151635565266
+Phish,gat,Homogeneous GNN,original_5,X14,precision,95.52346089697876,2.2288927685582003
+Phish,gat,Homogeneous GNN,original_5,X14,recall,95.93360995850621,1.47871615611663
+Phish,gat,Homogeneous GNN,original_5,X14,roc_auc,98.86929460580912,0.21065709826879
+Phish,rgcn,Heterogeneous GNN,postreview_2,X14,accuracy,96.88969258589512,0.3478369631405314
+Phish,rgcn,Heterogeneous GNN,postreview_2,X14,average_precision,99.06190205073258,0.45595034198429035
+Phish,rgcn,Heterogeneous GNN,postreview_2,X14,binary_f1,96.43510668016597,0.3908769511854369
+Phish,rgcn,Heterogeneous GNN,postreview_2,X14,fpr,2.8205128205128203,0.526656305293429
+Phish,rgcn,Heterogeneous GNN,postreview_2,X14,macro_f1,96.83825934439606,0.3520001620023414
+Phish,rgcn,Heterogeneous GNN,postreview_2,X14,micro_f1,96.88969258589512,0.3478369631405314
+Phish,rgcn,Heterogeneous GNN,postreview_2,X14,pr_auc,99.05884550495082,0.4586200212504263
+Phish,rgcn,Heterogeneous GNN,postreview_2,X14,precision,96.35800718823415,0.6564284883687832
+Phish,rgcn,Heterogeneous GNN,postreview_2,X14,recall,96.51452282157676,0.37113161452278537
+Phish,rgcn,Heterogeneous GNN,postreview_2,X14,recall_at_fpr_le_1pct,93.69294605809128,0.6818123122470923
+Phish,rgcn,Heterogeneous GNN,postreview_2,X14,roc_auc,99.34035535695287,0.21140638227975558
+Phish,metaifd,Heterogeneous GNN,original_5,X14,accuracy,97.50452079566004,0.43173006822109
+Phish,metaifd,Heterogeneous GNN,original_5,X14,average_precision,99.58338986731951,0.026885782959840003
+Phish,metaifd,Heterogeneous GNN,original_5,X14,binary_f1,97.15129681062253,0.48559369333362
+Phish,metaifd,Heterogeneous GNN,original_5,X14,fpr,2.56410256410256,0.81715056307576
+Phish,metaifd,Heterogeneous GNN,original_5,X14,macro_f1,97.46549624023586,0.43699058552104003
+Phish,metaifd,Heterogeneous GNN,original_5,X14,micro_f1,97.50452079566004,0.43173006822109
+Phish,metaifd,Heterogeneous GNN,original_5,X14,precision,96.72083215444508,1.01044370206964
+Phish,metaifd,Heterogeneous GNN,original_5,X14,recall,97.5933609958506,0.61545215660544
+Phish,metaifd,Heterogeneous GNN,original_5,X14,roc_auc,99.65009575486754,0.02424340038689
+Ponzi,rf,Tabular,original_5,X14,accuracy,87.95539033457248,0.62205206433759
+Ponzi,rf,Tabular,original_5,X14,average_precision,57.45383006724288,1.03882681496663
+Ponzi,rf,Tabular,original_5,X14,binary_f1,47.05446853516657,2.81876827013294
+Ponzi,rf,Tabular,original_5,X14,fpr,3.8095238095238,0.36219048767708
+Ponzi,rf,Tabular,original_5,X14,macro_f1,70.12959848370998,1.5826123380642099
+Ponzi,rf,Tabular,original_5,X14,micro_f1,87.95539033457248,0.62205206433759
+Ponzi,rf,Tabular,original_5,X14,precision,62.06521739130435,3.6132108996944896
+Ponzi,rf,Tabular,original_5,X14,recall,37.89473684210526,2.3537557657892503
+Ponzi,rf,Tabular,original_5,X14,roc_auc,83.88699020277969,1.14638321408167
+Ponzi,lightgbm,Tabular,original_5,X14,accuracy,88.10408921933085,0.0
+Ponzi,lightgbm,Tabular,original_5,X14,average_precision,60.49461197559389,0.0
+Ponzi,lightgbm,Tabular,original_5,X14,binary_f1,46.66666666666666,0.0
+Ponzi,lightgbm,Tabular,original_5,X14,fpr,3.463203463203463,0.0
+Ponzi,lightgbm,Tabular,original_5,X14,macro_f1,69.9860529986053,0.0
+Ponzi,lightgbm,Tabular,original_5,X14,micro_f1,88.10408921933085,0.0
+Ponzi,lightgbm,Tabular,original_5,X14,precision,63.63636363636363,0.0
+Ponzi,lightgbm,Tabular,original_5,X14,recall,36.84210526315789,0.0
+Ponzi,lightgbm,Tabular,original_5,X14,roc_auc,85.6858054226475,1.2412670766236363e-14
+Ponzi,xgboost,Tabular,postreview_2,X14,accuracy,88.32713754646839,0.33250081449811464
+Ponzi,xgboost,Tabular,postreview_2,X14,average_precision,60.91685466356766,0.2639319722375282
+Ponzi,xgboost,Tabular,postreview_2,X14,binary_f1,46.38807714786675,2.3181522685267186
+Ponzi,xgboost,Tabular,postreview_2,X14,fpr,3.0303030303030303,0.0
+Ponzi,xgboost,Tabular,postreview_2,X14,macro_f1,69.91924188277939,1.2463719973548693
+Ponzi,xgboost,Tabular,postreview_2,X14,micro_f1,88.32713754646839,0.33250081449811464
+Ponzi,xgboost,Tabular,postreview_2,X14,pr_auc,60.47028469955586,0.27779790158159423
+Ponzi,xgboost,Tabular,postreview_2,X14,precision,65.96969696969697,1.4317981399912014
+Ponzi,xgboost,Tabular,postreview_2,X14,recall,35.78947368421052,2.353755765789252
+Ponzi,xgboost,Tabular,postreview_2,X14,recall_at_fpr_le_1pct,25.26315789473684,3.9909870758166055
+Ponzi,xgboost,Tabular,postreview_2,X14,roc_auc,87.41968557758032,0.24833769138188666
+Ponzi,sage,Homogeneous GNN,original_5,X14,accuracy,91.2267657992565,0.67531234663884
+Ponzi,sage,Homogeneous GNN,original_5,X14,average_precision,66.0424603623935,2.40193992725363
+Ponzi,sage,Homogeneous GNN,original_5,X14,binary_f1,64.32236392209467,4.118400032644621
+Ponzi,sage,Homogeneous GNN,original_5,X14,fpr,3.03030303030303,0.530192585018
+Ponzi,sage,Homogeneous GNN,original_5,X14,macro_f1,79.65965081020529,2.22885394976055
+Ponzi,sage,Homogeneous GNN,original_5,X14,micro_f1,91.2267657992565,0.67531234663884
+Ponzi,sage,Homogeneous GNN,original_5,X14,precision,75.4084582084582,2.47801348798685
+Ponzi,sage,Homogeneous GNN,original_5,X14,recall,56.315789473684205,6.05834970169544
+Ponzi,sage,Homogeneous GNN,original_5,X14,roc_auc,87.32513100934153,1.6810727060999902
+Ponzi,gat,Homogeneous GNN,original_5,X14,accuracy,91.89591078066914,1.2441041286752001
+Ponzi,gat,Homogeneous GNN,original_5,X14,average_precision,67.45147615051098,5.44286383183835
+Ponzi,gat,Homogeneous GNN,original_5,X14,binary_f1,66.03139007313581,5.26071219374374
+Ponzi,gat,Homogeneous GNN,original_5,X14,fpr,2.16450216450216,1.01524150645528
+Ponzi,gat,Homogeneous GNN,original_5,X14,macro_f1,80.71476560601457,2.97033489309872
+Ponzi,gat,Homogeneous GNN,original_5,X14,micro_f1,91.89591078066914,1.2441041286752001
+Ponzi,gat,Homogeneous GNN,original_5,X14,precision,81.26666666666665,7.9561297123664305
+Ponzi,gat,Homogeneous GNN,original_5,X14,recall,55.789473684210535,5.06194317412403
+Ponzi,gat,Homogeneous GNN,original_5,X14,roc_auc,84.24242424242424,1.68494373422729
+Ponzi,rgcn,Heterogeneous GNN,postreview_2,X14,accuracy,91.15241635687732,0.7150700394673357
+Ponzi,rgcn,Heterogeneous GNN,postreview_2,X14,average_precision,69.58347263409833,1.9084287954368016
+Ponzi,rgcn,Heterogeneous GNN,postreview_2,X14,binary_f1,63.85822021116138,2.1761941020714324
+Ponzi,rgcn,Heterogeneous GNN,postreview_2,X14,fpr,2.9437229437229435,0.8327006087303612
+Ponzi,rgcn,Heterogeneous GNN,postreview_2,X14,macro_f1,79.40837590085472,1.2868423153982458
+Ponzi,rgcn,Heterogeneous GNN,postreview_2,X14,micro_f1,91.15241635687732,0.7150700394673357
+Ponzi,rgcn,Heterogeneous GNN,postreview_2,X14,pr_auc,69.03504660524406,2.31303104814737
+Ponzi,rgcn,Heterogeneous GNN,postreview_2,X14,precision,75.83703703703704,5.334979169920369
+Ponzi,rgcn,Heterogeneous GNN,postreview_2,X14,recall,55.26315789473684,1.8608073189119698
+Ponzi,rgcn,Heterogeneous GNN,postreview_2,X14,recall_at_fpr_le_1pct,37.368421052631575,5.705127207547052
+Ponzi,rgcn,Heterogeneous GNN,postreview_2,X14,roc_auc,88.00182273866484,2.3908847763779937
+Ponzi,metaifd,Heterogeneous GNN,original_5,X14,accuracy,91.22676579925648,1.4057747510177698
+Ponzi,metaifd,Heterogeneous GNN,original_5,X14,average_precision,70.210049562214,3.7488207040993102
+Ponzi,metaifd,Heterogeneous GNN,original_5,X14,binary_f1,64.57487610428785,4.2930648638225195
+Ponzi,metaifd,Heterogeneous GNN,original_5,X14,fpr,3.03030303030303,1.3689513680382501
+Ponzi,metaifd,Heterogeneous GNN,original_5,X14,macro_f1,79.78359252515166,2.5587230069722002
+Ponzi,metaifd,Heterogeneous GNN,original_5,X14,micro_f1,91.22676579925648,1.4057747510177698
+Ponzi,metaifd,Heterogeneous GNN,original_5,X14,precision,75.97724867724868,8.51494872455876
+Ponzi,metaifd,Heterogeneous GNN,original_5,X14,recall,56.315789473684205,2.3537557657892503
+Ponzi,metaifd,Heterogeneous GNN,original_5,X14,roc_auc,87.21120984278879,1.5068114597903

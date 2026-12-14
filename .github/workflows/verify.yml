@@ -1,0 +1,17 @@
+name: Verify SIFE44 public artifact
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - run: python code/reproduce_tables.py
+      - run: python code/redraw_figures.py
+      - run: python code/verify_release.py
+      - run: python -m unittest discover -s tests -p test_features.py
